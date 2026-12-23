@@ -1,4 +1,3 @@
-
 let totalStudents = 0;
 
 function addStudent() {
@@ -20,4 +19,8 @@ function addStudent() {
     document.getElementById("total").textContent = totalStudents;
 
     document.getElementById("studentName").value = "";
+}
+
+function sayHello() {
+    alert("Hello! JavaScript is working!");
 }
