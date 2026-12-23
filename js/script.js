@@ -24,3 +24,5 @@ function addStudent() {
 function sayHello() {
     alert("Hello! JavaScript is working!");
 }
+
+console.log("Student Management System is working!");
