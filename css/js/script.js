@@ -1,8 +1,10 @@
 
+let totalStudents = 0;
+
 function addStudent() {
     let name = document.getElementById("studentName").value;
 
-    if (name === "") {
+    if (name.trim() === "") {
         alert("Please enter a student name!");
         return;
     }
@@ -12,6 +14,10 @@ function addStudent() {
     student.textContent = name;
 
     document.getElementById("studentList").appendChild(student);
+
+    totalStudents++;
+
+    document.getElementById("total").textContent = totalStudents;
 
     document.getElementById("studentName").value = "";
 }
